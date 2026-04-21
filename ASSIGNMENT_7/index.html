@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My E-commerce Store</h1>
+
+<div class="container">
+
+    
+    <h2>Products</h2>
+    <div id="products" class="product-grid"></div>
+
+    <hr>
+
+    
+    <h2>Cart</h2>
+    <div id="cart"></div>
+    <h3 id="total"></h3>
+
+    <hr>
+
+    
+    <h2>Checkout</h2>
+    <input type="text" id="customerName" placeholder="Your Name"><br><br>
+    <input type="text" id="address" placeholder="Address"><br><br>
+    <button onclick="checkout()">Place Order</button>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
